@@ -1,0 +1,32 @@
+{
+  "name": "pipeline-doctor-sample",
+  "version": "0.1.0",
+  "description": "A small TypeScript shop library.",
+  "scripts": {
+    "test": "vitest run",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ncbaral/pipeline-doctor-sample.git"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ncbaral/pipeline-doctor-sample/issues"
+  },
+  "homepage": "https://github.com/ncbaral/pipeline-doctor-sample#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true,
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.8",
+    "eslint": "^10.17.0",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  }
+}
