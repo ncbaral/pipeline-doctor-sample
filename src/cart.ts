@@ -19,6 +19,7 @@ export function addItem(cart: Cart, item: Item): Cart {
 }
 
 export function removeItem(cart: Cart, sku: string): Cart {
+  const before = cart.items.length;
   return { items: cart.items.filter((i) => i.sku !== sku) };
 }
 
