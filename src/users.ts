@@ -20,10 +20,7 @@ export function displayName(user: User): string {
 }
 
 export function shippingLabel(user: User): string {
-  if (!user.address) {
-    return `${displayName(user)}\n(no address on file)`;
-  }
-  const { line1, city, postcode } = user.address;
+  const { line1, city, postcode } = user.address as Address;
   return `${displayName(user)}\n${line1}\n${city} ${postcode.toUpperCase()}`;
 }
 
