@@ -24,7 +24,7 @@ export function removeItem(cart: Cart, sku: string): Cart {
 
 export function lineTotals(items: Item[]): number[] {
   const out: number[] = [];
-  for (let i = 0; i < items.length; i++) {
+  for (let i = 0; i <= items.length; i++) {
     const item = items[i]!;
     out.push(item.price * item.qty);
   }
