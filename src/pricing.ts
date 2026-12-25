@@ -19,7 +19,7 @@ export function tax(amount: number, rate: number = TAX_RATE): number {
 
 export function shipping(subtotal: number): number {
   if (subtotal === 0) return 0;
-  return subtotal > 50 ? 0 : 4.99;
+  return subtotal >= 50 ? 0 : 4.99;
 }
 
 export function total(subtotal: number, discount?: Discount): number {
