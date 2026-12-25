@@ -16,7 +16,7 @@ export function isWeekend(date: Date): boolean {
 }
 
 export function daysBetween(a: Date, b: Date): number {
-  return Math.round((b - a) / DAY_MS);
+  return Math.round((b.getTime() - a.getTime()) / DAY_MS);
 }
 
 export function toIsoDate(date: Date): string {
